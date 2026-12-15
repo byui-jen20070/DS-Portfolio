@@ -1,89 +1,61 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Sidney Jensen CV
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+# Sidney Jensen
+435-760-4403 | sidjensen@byui.edu
 
-<div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
-</div>
-
-
-## Currently
-
-Standing on the shoulders of giants
-
-### Specialized in
-
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
-
-
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
-
+## Summary:
+Knowledgeable programmer skilled in data collection, analysis, and management. Works well under pressure
+and meets deadlines and targets while delivering high-quality work. Highly effective at learning new things
+and project leadership. Consistently exceeds customer expectations and develops cost-effective solutions to
+complex problems.
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`April 2023 - Current`
+__BYU-Idaho: Bachelor Business Management__
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+- Database Certificate
+- Basic Accounting Certificate
+- Business and Leadership Certificate
+- Business Administration Certificate
+- Data Science Certificate
 
-- Sizar
+`June 2013 - June 2017`
+__Ridgeline High School: High School Diploma__
 
-`1667 - death`
-__Trinity College, Cambridge__
+## Professional Experience
 
-- Fellow
+__Payroll Administrator__
+Fox Pest Control
 
+- Managed and prepared payroll semi-monthly for 100+ sales reps, terminations, claims, and tax forms.
+- Developed and planned for improvements in payroll processes. Achieving quicker processing time
+  while maintaining 99% accuracy.
 
+__Shipping & Receiving Clerk__
+RR Donnelley
 
-## Awards
+- Orchestrated routing by producing accurate shipping documentation and package labels.
+- Utilized Excel, Microsoft, UPS, and FedEx software, while maintainin accuracy.
 
-`2012`
-President, *Royal Society*, London, UK
+__Night Manager__
+Kneaders
 
-Associate, *French Academy of Science*, Paris, France
+- Guided and motivated night team by establishing and communicating responsibilities to each team
+  member.
+- Maintained positive customer relations by addressing problems and implementing corrective actions.
 
+__Farm Laborer__
+D & H Farm
 
-
-## Publications
-
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
-
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
-
-
-## Occupation
-
-`1600`
-__Royal Mint__, London
-
-- Warden
-- Minted coins
-
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
+- Took care of calves from newborn to 6 months old.
+- Moved irrigation pipe during growing seasons and closely monitored crops for growth progress or 
+  issues.
 
 
 
 <!-- ### Footer
 
-Last updated: May 2013 -->
+Last updated: December 2026 -->
